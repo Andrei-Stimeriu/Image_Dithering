@@ -1,5 +1,5 @@
 # Image_Dithering
-TESTEAZĂ PROGRAMUL LA ADRESA: https://andrei-stimeriu.github.io/Image_Dithering/
+TESTEAZĂ PROGRAMUL [AICI](https://andrei-stimeriu.github.io/Image_Dithering/)
 
 Image dithering (HTML + CSS + JAVASCRIPT)
 (Error diffusion)
