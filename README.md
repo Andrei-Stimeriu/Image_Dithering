@@ -1,6 +1,6 @@
 # Image dithering (HTML + CSS + JAVASCRIPT)
 ## (Error diffusion)
-TESTEAZĂ PROGRAMUL [AICI](https://andrei-stimeriu.github.io/Image_Dithering/)
+### TESTEAZĂ PROGRAMUL [AICI](https://andrei-stimeriu.github.io/Image_Dithering/)
 
 Modul „Lin” are rezultate mai bune decât „Tablă de șah”. (configurații de „error diffusion” diferite, modul lin are una mai amplă)
 
